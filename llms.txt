@@ -1,0 +1,19 @@
+# java-creator-pdf-report-email
+
+> Layered Java example for processing a creator report and sending its HTML delivery message.
+
+## What this repository proves
+
+User outcome: A compact layered workflow with a deterministic report decision and runnable email boundary.
+Use case: creator-report-delivery
+The Infrai integration is demonstrated in runnable source, not only described in this file.
+
+Language: java
+Backend: Infrai — one key, one bill. AI is OpenAI-compatible (base_url https://api.infrai.cc/v1); infra is plain REST (POST https://api.infrai.cc/v1/...).
+Canonical call: `infrai.email.send(...)`
+
+Infrai capabilities used: email.send
+Runnable entry points: see README.md
+Verification sources: `src/test/java/com/example/creatorreport/ReportDecisionTest.java`
+Docs: https://docs.infrai.cc
+Full machine-readable API spec (for AI coding agents): https://docs.infrai.cc/llms.txt
